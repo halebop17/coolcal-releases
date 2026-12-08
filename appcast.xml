@@ -3,40 +3,18 @@
     <channel>
         <title>CoolCal</title>
         <item>
-            <title>CoolCal 1.5</title>
-            <pubDate>Sun, 06 Dec 2026 15:27:38 +0000</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+            <title>CoolCal 1.5.1</title>
+            <pubDate>Tue, 08 Dec 2026 05:37:20 +0000</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
-<p>CoolCal 1.5 brings event details, meeting alerts, reminders, search and a rebuilt world clock.</p>
-<h3>Your day at a glance</h3>
+<p>CoolCal 1.5.1 is a small fix.</p>
 <ul>
-<li>Click an event for its details: the time in each world-clock city, place, people, notes, Join, Open in Calendar and Copy Link.</li>
-<li>Meeting alerts in three styles, at the start or up to five minutes before. Return joins, Esc dismisses, and you can snooze (Settings › Alerts).</li>
-<li>Apple Reminders in the agenda, with a circle to tick them off. Turn it on in Settings › Calendar.</li>
-<li>Search events a year back and ahead with /, ⌘F or the magnifier.</li>
-<li>Hours in meetings this week, with the busiest day, under the month.</li>
-</ul>
-<h3>Menu bar</h3>
-<ul>
-<li>A second time zone in the menu bar.</li>
-<li>The meeting in progress (“22m left”), orange five minutes before the next one, and “Free until 16:00”.</li>
-</ul>
-<h3>World clock</h3>
-<ul>
-<li>A 24-hour bar per city in sky colours. Drag, swipe or use ← → to move every city at once.</li>
-<li>The best shared work hour is highlighted, and you can create an event at the time you picked.</li>
-<li>Share my free time: your free slots in your time or another city’s, ready to copy.</li>
-</ul>
-<h3>Also new</h3>
-<ul>
-<li>CoolCal now updates itself: it checks for new versions about once a day. To check right away, right-click the menu bar icon and choose Check for Updates…</li>
-<li>Text stays readable in every theme, and the calendar, agenda and world clock are clearer apart.</li>
-<li>Fixed: the direct download could be refused calendar access without being asked.</li>
+<li>The date in the menu bar icon is now white on coloured icons, so it is easy to read.</li>
 </ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/coolcal-releases/releases/download/v1.5/CoolCal-1.5.dmg" type="application/octet-stream" sparkle:edSignature="xDZfR7gecAdvhF1FK6JNqlenIToZkZ8VL06/zf/MJmn2gP1+m4jXoG3cnfk8/WQFHcsoqrSE3Aou8IGoGkstCA==" length="5670312"/>
+            <enclosure url="https://github.com/halebop17/coolcal-releases/releases/download/v1.5.1/CoolCal-1.5.1.dmg" type="application/octet-stream" sparkle:edSignature="nc0OIGTtJiKsCJ7uwDCB1vAkBilvMThRRcRIwHAfZWhhsDaz9nKXASHRabh/BWFaMsPUR6T9gu2pt4mQsi3IAA==" length="5670818"/>
         </item>
     </channel>
 </rss>
