@@ -3,15 +3,19 @@
     <channel>
         <title>CoolCal</title>
         <item>
-            <title>CoolCal 1.6.0</title>
-            <pubDate>Mon, 14 Dec 2026 04:27:16 +0000</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+            <title>CoolCal 1.6.1</title>
+            <pubDate>Fri, 18 Dec 2026 16:27:30 +0000</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <description><![CDATA[
-<p>Bug fixes release.</p>
+<ul>
+<li>Report a Problem… in the CoolCal menu and a new Support tab in Settings send bug reports, ideas and questions, with screenshots if you like, straight to Monokern support.</li>
+<li>CoolCal Manual in the menu opens the manual on monokern.app; the Support tab also links to the changelog.</li>
+<li>About CoolCal is now in the menu too.</li>
+</ul>
             ]]></description>
-            <enclosure url="https://github.com/halebop17/coolcal-releases/releases/download/v1.6.0/CoolCal-1.6.0.dmg" type="application/octet-stream" sparkle:edSignature="ZkS7M12ssl9Ut8K9lXOzRKqB0jVY+mdnvgkSkH/7oNiGQlMWsV5BeL5DMDSuXkhgSCgS6jFpm7wh0EdBMKiKCw==" length="6073613"/>
+            <enclosure url="https://github.com/halebop17/coolcal-releases/releases/download/v1.6.1/CoolCal-1.6.1.dmg" type="application/octet-stream" sparkle:edSignature="CxyC1asfUdNh13kJoZq9ljzx4J0/HA1LxCL53Cuq4MVuCLV7xMg7twEAsoecjGBmXZVS2q+pV4LMrGy2wvp7Aw==" length="6643866"/>
         </item>
     </channel>
 </rss>
